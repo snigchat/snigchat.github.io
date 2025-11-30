@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Ansu Chatterjee</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="./StyleFiles/Style_2511291248.css">
+<link rel="stylesheet" href="./StyleFiles/Style_2511291248_Addendum.css">
+<!-- <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-theme-black.css"> -->
+<!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto"> -->
+<!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> -->
+<style>
+html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif;}
+.w3-sidebar {
+  z-index: 3;
+  width: 250px;
+  top: 43px;
+  bottom: 0;
+  height: inherit;
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="w3-top">
+  <div class="w3-bar w3-theme w3-top w3-left-align w3-large">
+    <a class="w3-bar-item w3-button w3-right w3-hide-large w3-hover-white w3-large w3-theme-l1" href="javascript:void(0)" onclick="w3_open()"><i class="fa fa-bars"></i></a>
+    <a id="top"></a>
+    <a href="#" class="w3-bar-item w3-button w3-theme-l1">Home</a>
+    <a href="#Contact" class="w3-bar-item w3-button w3-hide-small w3-hide-medium w3-hover-white">Contact</a>
+    <a href="#Lab" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Lab members</a>
+    <a href="#Papers" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Publications</a>
+    <a href="#Teaching" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Teaching</a>
+<!--     <a href="#" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Research interests</a> -->
+    <div class="nav__dropdown">
+            <a href="#Research" class="nav__link">
+            <i class='bx bx-user nav__icon' ></i>
+            <span class="w3-bar-item w3-button w3-hide-small w3-hover-white">Research interests</span>
+            <i class='bx bx-chevron-down nav__icon nav__dropdown-icon'></i>
+            </a>
+            <div class="nav__dropdown-collapse">
+              <div class="nav__dropdown-content">
+                <a href="#DTPM" class="nav__dropdown-item w3-hover-white">Digital Twins and Precision Medicine</a>
+                <a href="#DASC" class="nav__dropdown-item w3-hover-white">Data Sciences Foundations/Theory (AI-ML-Statistics)</a>
+                <a href="#CSI" class="nav__dropdown-item w3-hover-white">Conditional inference (Bayesian, resampling, EL, ...)</a>
+                <a href="#LDD" class="nav__dropdown-item w3-hover-white">Limited Description Data</a>
+<!-- 
+                <a href="#" class="nav__dropdown-item w3-hover-white">Precision medicine using AI-ML-DS-Stat</a>
+ -->
+<!-- 
+                <a href="#" class="nav__dropdown-item w3-hover-white">Environmental Sciences using AI-ML-DS-Stat</a>
+ -->
+                <a href="#DSA" class="nav__dropdown-item w3-hover-white">Other Trans-disciplinary Applications</a>
+              </div>
+            </div>
+          </div>
+  </div>
+</div>
+
+<!-- 
+<header class="header">
+  ...
+  <div class="header__toggle">
+    <i class='bx bx-menu' id="header-toggle"></i>
+  </div>
+  </div>
+</header>
+ -->
+
+
+<!-- Sidebar -->
+<nav class="w3-sidebar w3-bar-block w3-collapse w3-large w3-theme-l5 w3-animate-left" id="mySidebar">
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-right w3-xlarge w3-padding-large w3-hover-black w3-hide-large" title="Close Menu">
+    <i class="fa fa-remove"></i>
+  </a>
+            <br>
+          <br>
+<img src="./Photo/Ami.jpg" style="width:100%" alt="Avatar">
+<!--            <br> -->
+<!--  <h4 class="w3-bar-item"><b>Home</b></h4> -->
+	
+  <a class="w3-bar-item w3-button w3-hover-black" href="#Contact">Contact</a>
+  <a class="w3-bar-item w3-button w3-hover-black" href="#Lab">Lab members</a>
+  <a class="w3-bar-item w3-button w3-hover-black" href="#Papers">Publications</a>
+  <a class="w3-bar-item w3-button w3-hover-black" href="#Teaching">Teaching</a>
+  <a class="w3-bar-item w3-button w3-hover-black" href="#Research">Research Interests</a>
+<!-- 
+    <div class="nav__dropdown">
+            <a href="#" class="nav__link">
+            <i class='bx bx-user nav__icon' ></i>
+            <span class="w3-bar-item w3-button w3-hide-small w3-hover-white">Research interests</span><h6>
+<!~~             <i class='bx bx-chevron-down nav__icon nav__dropdown-icon'></i> ~~>
+            </a>
+            <p class="smaller-two">
+            <div class="nav__dropdown-collapse-side">
+              <div class="nav__dropdown-content-side">
+                <a href="#DASC" class="nav__dropdown-item w3-hover-white">AI-ML-Stat Foundations</a>
+                <a href="#" class="nav__dropdown-item w3-hover-white">Conditional inference </a>
+                <a href="#LDD" class="nav__dropdown-item w3-hover-white">Constrained Data</a>
+                <a href="#" class="nav__dropdown-item w3-hover-white">Digital Twins</a>
+                <a href="#" class="nav__dropdown-item w3-hover-white">Precision medicine</a>
+                <a href="#" class="nav__dropdown-item w3-hover-white">Environmental DS</a>
+                <a href="#" class="nav__dropdown-item w3-hover-white">Other Applications</a>
+              </div>
+            </div> </p>
+ 		</h6>
+           </div>
+ -->
+</nav>
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay w3-hide-large" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+<!-- Main content: shift it to the right by 300 pixels when the sidebar is visible -->
+<div class="w3-main" style="margin-left:300px">
+
+  <div class="w3-row w3-padding-64"  id = "Contact">
+  	<br><br>
+      <h1 class="w3-text-teal">Contact:</h1>
+      <p> <h3>
+      		&nbsp; &nbsp; Snigdhansu (Ansu) Chatterjee, <br>
+      		&nbsp; &nbsp; Department of Mathematics and Statistics, <br>
+      		&nbsp; &nbsp; University of Maryland Baltimore County, <br>
+      		&nbsp; &nbsp; Email: snigchat at umbc dot edu (preferred), <br>
+      		&nbsp; &nbsp; Phone: 410 dot 455 dot 2235. <br>
+		</h3>	
+		<br>
+		 <h4>&nbsp; &nbsp; &nbsp; &nbsp;  If you are interested in the <u> <b> Statistics </b> Ph.D. or MS programs</u> at UMBC, and do not find adequate or relevant information in the department or UMBC webpages (sometimes these websites are not up to date), feel free to contact me by email.
+		</h4> 
+		<br>
+       	</p>
+  </div>
+
+  <div class="w3-row w3-padding-64" id = "Lab">
+  	<br><br>
+      <h1 class="w3-text-teal" >Chatterjee Lab members:</h1>
+      <p> 
+		 <h4> Additional details will come soon.
+		 </h4> 
+		 <br>
+	<ol>
+	<li> <b> Siddhartha Nandy	</b> Post-doc. </li>
+	<li> <b> Vishal Subedi	</b> Grad student. </li>
+	<li> <b> Fred Azizi	</b> Grad student. </li>
+	<li> <b> Pratyusha Sarkar	</b> Grad student. </li>
+	<li> <b> Jhilam Sur	</b> Grad student. </li>
+	<li> <b> Yuting Liu	</b> Grad student. </li>
+	<li> <b> Olivia Yuengling	</b> Undergrad student. </li>
+<!-- 	<li> <b> Vishal Subedi	</b> Grad student. </li> -->
+       	</p>
+  </div>
+
+
+
+  <div class="w3-row w3-padding-64" id = "Papers">
+  	<br><br>
+      <h1 class="w3-text-teal">Publications:</h1>
+      <p> 
+		 <h4>&nbsp; &nbsp; &nbsp; &nbsp;  For a listing of my papers, see my 
+  <a href="https://scholar.google.com/citations?user=DPn4MMIAAAAJ", style = "text-decoration:none;;font-family:tahoma;color:green", ="" target="_blank"> Google Scholar profile. </a>
+
+		</h4> 
+		<br>
+       	</p>
+  </div>
+
+
+<!-- 
+For a listing of my papers, see my 
+  <a href="https://scholar.google.com/citations?user=DPn4MMIAAAAJ", style = "text-decoration:none;;font-family:tahoma;color:green", ="" target="_blank"> Google Scholar profile. </a>
+ -->
+  
+  
+
+  <div class="w3-row w3-padding-64"  id = "Teaching">
+  	<br><br>
+      <h1 class="w3-text-teal">Teaching and course materials:</h1>
+      <p> 
+		 <h4>&nbsp; &nbsp; &nbsp; &nbsp;  Most of my course materials are available to registered students only, via university-controlled portals. Some lecture materials (mostly on data science foundations and related topics) will eventually make it here. 
+		</h4> 
+		<br>
+       	</p>
+  </div>
+  
+  
+  
+  <div class="w3-row w3-padding-64"  id = "Research">
+  <br> <br>
+      <h1 class="w3-text-teal">Research interests:</h1>
+<h4> My research interests are numerous; however;   time (primarily), resources and collaborators are limited. I work on both the <b> theory/foundations </b> and the <i> applications </i> of data science, broadly defined as the collection of data-driven techniques and algorithms that are often labeled as artificial intelligence (AI), machine learning (ML) or Statistics (Stat). 
+<br>
+Below are a few topics that I am currently interested in. There are deep connections and interplay between these topics, and most of my research activities address several of these topics simultaneously. </h4>
+       <div id="content">
+ 
+<ol>
+
+
+<h3><p id = "DTPM">
+<br> <br>
+<li> 
+<b> <u> 
+ <a  style = "text-decoration:none;padding-top: 20px;;font-family:tahoma;color:green">
+ Digital Twins: Neurodegenerative Diseases, Precision Medicine and other applications</a> </u></b> 
+</li>
+ </p>
+ </h3>
+
+<h4>
+<p>
+This is currently my main focus area relating to the <b><u> applications </u></b> of <i> artificial intelligence(AI), machine learning (ML) and Statistics </i> to real-world scientific problems. Parts of this project is supported by <a  href="https://www.nsf.gov/awardsearch/show-award?AWD_ID=2436549"
+target="_blank", style = "text-decoration:none;;font-family:tahoma;color:green"> US NSF grant DMS-2436549. </a>
+<br>
+
+Our primary application focus is on neurodegenerative diseases, like Alzheimer's or Parkinson's. However, the data science core for digital twins (DT) that we are developing is transportable to many other domains. In particular, we are also studying cancer and personalized treatment regimes for cancer patients, and some other applications not related to medicine but useful for DT studies. 
+</p>
+
+<ol type="I">
+<li>
+<b> Verification, validation, uncertainty quantification (VVUQ): </b> We are working on several aspects of <i> digital twins </i>, one major focus topic being VVUQ. One aspect that we are focussing on is monitoring an entire cohort of individuals (for changes in the brain, for example) and personalized detection and signaling of any changes (that may be a trigger or symptom of Alzheimer's, for example). The techniques we use involve many of the research topics listed below.
+</li>
+
+<li>
+<b>Discovering dynamical systems from data:</b> Our work on DT involves close interplay between domain sciences and data sciences, and one of the very exciting research questions we would like to address is <i> can we discover scientific equations from data</i>? We are studying multiple aspects of this problem, and some of the results we obtained so far are extremely promising!
+</li>
+
+<li>
+<b>(Generative) AI on neurodegenerative data:</b> This branch of research couples with my studies on the theoretical aspects of AI and related techniques! Some details are listed below. 
+</h4>
+
+
+
+
+<h3><p id = "DASC">
+<br> <br>
+<li> 
+<b> <u> 
+ <a style = "text-decoration:none;padding-top: 20px;;font-family:tahoma;color:green">
+ Data Sciences- Foundations: Theory, Algorithms, Software (DS-F: TAS) </a> </u></b> 
+</li>
+ </p>
+ </h3>
+
+<h4>
+<p>
+This is currently my primary research program on the <b> <u> foundational or theoretical aspects </u></b> of <i> artificial intelligence(AI), machine learning (ML) and Statistics. </i>
+</p>
+
+<ol type="I">
+<li><b> Theoretical development of Data Sciences: </b>
+We primarily study the <i> <b>theoretical foundations and principles, </b></i> of various topics that come under the broad umbrella of Data Science, including AI, ML, Statistics, to understand their consistency, optimality and other properties. We also work on the <i> <b>algorithmic and methodological aspects, </b></i> often in relation to a 
+<a href= "#DTPM", style = "text-decoration:none;;font-family:tahoma;color:green"> specific inter-disciplinary application. </a> Thus, our work encompasses questions about <i> why prefer a particular (data science) technique over another,  how to make the best use of the data and available computational resources, how to quantify our uncertainty about the results we obtain, </i> and so on. 
+</li>
+
+<li><b> Uncertainty quantification: </b>
+A considerable part of our research may be termed <i> <b> uncertainty quantification (UQ). </b></i>  We take a very broad view of UQ, and study probability and probabilistic inference including considerations for complex forms of dependencies, multi-dimensional extremes and heavy tails, generative models of many kinds, risk assessment and decision making under uncertainties, forecasting and predictions, multi-scale and multi-resolution aspects. In some studies, UQ also relates to <i> <b> privacy, confidentiality, representativeness </b></i> in both the data and methods, which we broadly study under 
+<a href= "#LDD", style = "text-decoration:none;;font-family:tahoma;color:green"> <i> <b> limited description data  </b></i> methods. </a>
+</li>
+
+<li><b> Scientific dynamics discovery: </b>
+Another topic of great interest to me currently is <i> how to enable scientific discoveries from data</i>? This related to the fourth and fifth paradigm of scientific discovery process, and my students, collaborators and  are actively engaged with this topic!
+</li>
+
+<li><b> Statistical connections: </b>
+Our research techniques often take us into <a href= "#CSI", style = "text-decoration:none;;font-family:tahoma;color:green"> the worlds of <i> <b>Bayesian statistics and resampling techniques, </b></i>  which help build inter-disciplinary bridges between Statistics, Computer Science and parts of Mathematics. </a> We often look at 
+<a href= "#DataGeometry", style = "text-decoration:none;;font-family:tahoma;color:green"> <i> <b>  high-dimensional data geometry </b></i></a> to understand properties of the data and algorithms. 
+</li>
+
+
+
+<li> <b> Data Geometry: </b> The 
+<a id = "DataGeometry", style = "text-decoration:none;padding-top: 20px;;font-family:tahoma;color:green">
+geometrical and topological </a> properties of data, especially in high-dimensions, are of great interest to me. There are numerous geometric aspects that one may consider: our focus is tied to the interplay between the probabilistic (measure-theoretic) properties as exhibited by the data in the context of the geometry of the space such data are in. 
+</li>
+
+<li><b> Competition between different opimalities: </b>
+The theoretical properties and algorithmic aspects may often be in competition with each other. For example, <i> <b>statistical optimality,</b></i> which captures how to extract the greatest possible information out of data, may clash with <i> <b>computational optimality,</b></i> which argues for efficient and fast computations. We study how to balance these different needs of data science research. 
+</li>
+</h4>
+<!-- </ol> -->
+
+
+<h3><p id = "CSI">
+<br> <br>
+<li> 
+<b> <u> 
+ <a  style = "text-decoration:none;padding-top: 20px;;font-family:tahoma;color:green">
+ Conditional Inference </a> </u></b>
+ </li>
+ </p>
+ </h3>
+
+<h4>
+<p>
+Conditional statistical methodology is structured to exploit the available and existing data. This is our core topic of research in mainstream Statistics. The three main lines of research that we pursue here are (admittedly, these three streams have completely different philosophical foundations):
+</p>
+
+<ol type="I">
+
+
+<li>
+<b> Bayesian Statistics: </b> Our research is mainly on using Bayesian principles and theory for understanding and enhancing <a href= "#DS", style = "text-decoration:none;;font-family:tahoma;color:green"> machine learning, artificial intelligence including deep learning </a> algorithms, primarily with a view to 
+<b><i> quantifying uncertainty </i></b> in the answers obtained by such algorithms, 
+<b><i> assessing the risk </i></b> associated with using results from such algorithms, 
+and <b><i> conducting statistical inference and causality studies </i></b> in ML/AI
+frameworks. 
+<br>
+We also work on Bayesian methodological developments and applications to 
+<a href= "#DSA", style = "text-decoration:none;;font-family:tahoma;color:green"> inter-disciplinary applications, </a> and other statistical applications.
+</li>
+
+
+<li>
+<b> Resampling Techniques: </b> This is philosophically very different from Bayesian statistics, and encompasses a broad area of research where we either repeatedly use the observed data, or assign random weights to data, or try to imitate the data generating process or optimization framework in a variety of ways. Despite being fundamentally different from Bayesian techniques from a philosophical standpoint, in practical terms, resampling often achieves very similar goals of <a href= "#DS", style = "text-decoration:none;;font-family:tahoma;color:green"><b><i> uncertainty quantification, risk assessment, statistical inference and causality</i></b> in all kinds of data science 
+frameworks. </a>
+<br>
+I have been working on resampling for a long time now, and this remains a core (and fun) topic of research for me, owing to its never-ending potential.
+</li>
+
+<li>
+<b> Empirical Likelihood Techniques: </b> 
+A third approach for statistical inference relying primarily on observed data is via <i> empirical likelihood. </i> We are generalizing some aspects fo empirical likelihood to make make it more appealing for geometric inference and a few other things. 
+</li>
+</h4>
+<!-- </ol> -->
+
+
+
+<h3><p id = "LDD">
+<br> <br>
+<li>
+<b> <u> 
+ <a  style = "text-decoration:none;padding-top: 20px;;font-family:tahoma;color:green">
+ Limited Description Data </a> </u></b> 
+</li>
+ </p>
+ </h3>
+
+<h4>
+Much of statistics, and almost all of artificial intelligence and deep learning and machine learning methodology is built around assumptions of ``nice'' data:
+ <i> (i) </i> there is representative, unbiased and adequate data from all sub-groups and sub-domains of interest,  <i> (ii) </i> sampling artefacts are not present in data, 
+  <i> (iii) </i> observations are statistically independent and identically distributed (iid), and so on. 
+
+<br>
+
+What if all of these are not true, as if often the case for real data? That is, what if data is biased or unrepresentative and dependent on the sampling scheme, there are small amount of data or no data from some sub-populations, there are missing observations and systematic biases and errors in the observations, and the observations are not independent or identically distributed? What if the directly observed data in some domains or areas are <b> <i> too few in number </i> </b> for meaningful conclusions to be drawn? What if the <b> <i> data fails to meet fairness, diversity, equity, representativeness </b> </i> standards? Can we ensure that the analysis of such datasets 
+<b> <i> meet fairness, as well as privacy and confidentiality </b> </i> standards?
+</p>
+
+<p>
+<br>
+We research on such <a href= "#LDD", style = "text-decoration:none;;font-family:tahoma;color:green">  limited description data </a>
+from a number of different perspectives:
+</p>
+
+<ol type="I">
+
+<li>
+<b> Small Area Models: </b> This is now a well-established field, where we consider the problem that the data from some or all the sub-populations are not adequate in size, but we can borrow strengths across sub-populations. Our research on this takes us into  
+<a href= "#CSI", style = "text-decoration:none;;font-family:tahoma;color:green"> Bayesian statistics, resampling techniques, </a> and many other interesting topics. 
+</li>
+
+<li>
+<b> Unrepresentative data, non-probability sampling, citizen-generated data: </b> 
+Like it or not, much of the available <i> data </i> in today's world do not adhere to the strict statistical and mathematical assumptions we would like to impose. Consequently, we have to devise Data Science (AI-ML-Stat) methodologies for data that are biased or unrepresentative. 
+</li>
+
+<li>
+<b> Synthetic data: </b> 
+Artificial datasets are extremely useful for public dissemination, research purposes, and many other uses. Such datasets are critical for development of digital twins. 
+We work on the delicate balance between data representativeness, confidentiality, security  and the quality of the results obtained analyzing such artificial datasets. This arm of research also involves deep dives into 
+<a href= "#CSI", style = "text-decoration:none;;font-family:tahoma;color:green"> Bayesian statistics, resampling techniques</a> as well as 
+<a href= "#DASC", style = "text-decoration:none;;font-family:tahoma;color:green"> machine learning and artificial intelligence </a> techniques. 
+<!-- <a href="#top">Back to top</a> -->
+</li>
+
+
+<li>
+<b> Record Linkage, Entity Resolution: </b> 
+We try to construct larger datasets from smaller ones, by discovering relationships between observations and among features. This topic engages us in 
+<a href= "#CSI", style = "text-decoration:none;;font-family:tahoma;color:green"> Bayesian statistics</a> as well as several interesting
+<a href= "#DS", style = "text-decoration:none;;font-family:tahoma;color:green"> machine learning </a> techniques. 
+</li>
+
+<li>
+<b> Federated Learning, Transfer Learning: </b> 
+This is a counterpart of <i> record linkage and entity resolution, </i> and instead of trying to discover relations between observations and features of different datasets, we transport the <b> <i> analyses and inferences </i> </b> of one dataset to another. This 
+helps in many ways: we can preserve privacy, confidentiality, respondent rights and data and intellectual property security, we can reduce computational costs, we can obtain better statistical inference with high accuracy and precision. 
+<br>
+This arm of research also involves deep dives into 
+<a href= "#CSI", style = "text-decoration:none;;font-family:tahoma;color:green"> Bayesian statistics</a> as well as 
+<a href= "#DASC", style = "text-decoration:none;;font-family:tahoma;color:green"> machine learning and artificial intelligence </a> techniques. 
+</li>
+
+
+
+<li>
+<b> Repeated Surveys: </b> 
+This research domain is on using <a href= "#CSI", style = "text-decoration:none;;font-family:tahoma;color:green"> Bayesian statistics, resampling techniques</a> and  
+<a href= "#DASC", style = "text-decoration:none;;font-family:tahoma;color:green"> machine learning and artificial intelligence </a> techniques to learn from surveys that are repeated over time. 
+<!-- <a href="#top">Back to top</a> -->
+</li>
+
+<li>
+<b> Privacy, Confidentiality: </b> 
+There is considerable overlap of this topic with <i> small area techniques, 
+record linkage and entity resolution, federated and transfer learning. </i> 
+</li>
+</h4>
+
+
+
+<h3><p id = "DSA">
+<br> <br>
+<li>
+<b> <u> 
+ <a  style = "text-decoration:none;padding-top: 20px;;font-family:tahoma;color:green">
+ Other trans-disciplinary data science applications </a> </u></b> 
+</li>
+ </p>
+ </h3>
+
+
+
+
+
+<h4>
+
+<p>
+It's wonderful to be able to use the multiple arms of Data Sciences, like AI, ML, Statistics, to solve real-world scientific problems! Here are some of the topics I work on:
+</p>
+
+<ol type="I">
+
+<li>
+<b> Health Informatics: </b> We study multimodal and multi-resolution data on various aspects of health and well-being, including medical images, genomics, cancer biology, and omics-data. This is an exciting field, one where I am learning a lot every day!
+</li>
+
+
+<li>
+<b> Social science and  informatics: </b> Can we use data science methods to predict violence, and more importantly, drivers of political violence? Similarly, can we analyze alliances between countries or other groups? We study such tremendously important questions, along with their causes and effects tied to climate change, environment and ecological systems, migrations, supply chain dynamics. 
+</li>
+
+<li>
+<b> Climate Informatics: </b> We try to understand properties of this planet's climate, environment and ecological systems,  using various <a href= "#DS", style = "text-decoration:none;;font-family:tahoma;color:green"><b><i> data science </i></b></a>
+techniques and domain sciences like physics and biology. This involves  using lots of  <a href= "#CSI", style = "text-decoration:none;;font-family:tahoma;color:green"><b><i> statistical techniques</i></b> for inference and uncertainty quantification,</a> along with physics-informed data science, extreme value statistics and so on. 
+</li>
+
+
+</h4>
+
+
+<!-- 
+ <ol> 
+
+<li> 
+<font color = "009933"> 
+<b> Joint Model Evaluation and Inference in Difficult Problems: </b> 
+</font>
+Our goal is to find out how to evaluate 
+different statistical models used for fitting spatio-temporal dependent data, while 
+simultaneously ensuring that any statistical inference and prediction made are
+consistent. We are studying a variety of methods, mainly involving 
+<font color = "cc0066">
+<i> <b> resampling
+techniques and Bayesian methods. 
+</b> </i>  </font>
+
+<br>
+<br>
+
+The application contexts for these methods are varied, involving 
+<font color = "6666ff">
+<i> (i) remote sensing and earth sciences, 
+(ii) socio-economic-political sciences, 
+(iii) neuroscience and imaging.</i> </font>
+Depending on the context, computational algorithms and focus of the study changes.
+
+<br>
+<br>
+
+A related currently funded project is titled:
+<b>  On conditional statistical procedures for simultaneous model 
+selection, inference and prediction in complex climate systems. </b> 
+<br>
+
+ In this project, methodology for studying climate data as functions of time and space 
+ will be developed. Many of such data series are oscillatory in nature but
+not strictly periodic, and vary in intensities at different points in time and in 
+different parts of the globe. A thorough study of these irregular oscillatory patterns is 
+of primary importance  for planning of infrastructural needs,  planning of 
+sustainable development and management of the planet's food, water and energy resources, 
+for decision making and addressing human, ecological and environmental 
+concerns, for better understanding of the physical process of climate systems and  
+to have more accurate predictive systems. The mutual dependence of these oscillatory
+ patterns and other climate variables will be studied.
+
+<br>
+The primary statistical challenges in modeling 
+these irregular, multi-scale and multi-dimensional, spatio-temporal processes will be 
+addressed using a functional data approach. Computational techniques and theoretical
+machinery will be developed for simultaneous model selection
+and inference in functional data, and in non-parametric and semi-parametric models 
+involving such data. Computation-based procedures will be developed  for testing 
+goodness of fit of models for functional spatio-temporal data, 
+and for verifying technical assumptions about the nature of spatial or temporal dependency
+ patterns. Bayesian and resampling-based inferential procedures will be 
+ developed, and used in multiple datasets.
+ 
+</li>
+
+<br>
+<br>
+
+<li> 
+<font color = "009933"> 
+<b>Studying the Geometry of High-Dimensional Data: </b> 
+</font>
+In this project, we consider various ways of eliciting structures and patterns 
+in data, while using as
+<i> minimal assumptions </i> as possible. For example, we do not 
+necessarily assume Gaussian distributions, or sparsity. Instead, we use 
+high-dimensional quantiles and other quantities that have interesting 
+robustness as well as efficiency properties. We develop related statistical 
+methodology, algorithms, theory and software (<font color = "cc0066"> MATS </font>). 
+The application domains for this 
+line of study are as in the previous case. 
+ -->
+
+
+<!-- 
+<br>
+<br>
+ -->
+
+
+<!-- 
+A related funded project is titled:
+<b> Multivariate Quantiles for Rapid Spatio-Temporal Threat Detection: </b> 
+Different kinds of data on societal attributes, observed from multiple sources, at 
+multiple locations and at different points in time, will be studied in this project. The 
+geometrical properties of such data will be analyzed to quantify and characterize the 
+normal patterns in the data, which will be then leveraged to identify sudden departures 
+from normal patterns within societies. Methodology for understanding normal patterns in 
+the data and rapidly detecting change in one or more aspects of the data will be devised 
+by the investigators. Data from different geographies around the world will be analyzed, 
+to formulate strategies for risk mitigation and emergency responses.
+
+<br>
+
+The geometric properties of high-dimensional spatio-temporal data will be studied by the 
+investigators of this project, to construct a multi-dimensional extremity indicator. This 
+indicator and other statistical and machine learning techniques will be used for rapid 
+spatio-temporal change detection, under a variety of technical conditions and frameworks. 
+Such changes may be towards specific known directions, or generic departures from normal 
+patterns. Methods for detecting changes in extremes and tails of multivariate probability 
+distributions will likewise be developed as part of this project. Social, economic, 
+political violence and supply chain logistics data will then be studied, to develop policy 
+and rapid response strategies using data-driven techniques. 
+ -->
+
+
+
+<!-- 
+</li>
+
+<br>
+<br>
+ -->
+
+<!-- 
+<li> 
+<font color = "009933"> 
+<b>Inference in small area statistics, and in complex surveys: </b> 
+</font>
+Complex surveys are often used in understanding features of finite populations, and 
+can associate unequal probabilities to the population elements to elicit properties of 
+interest. Voluntary participation and the possibility of the potential response being 
+tied to the actual probability of responding, thus resulting in non-ignorable 
+non-responses, makes analysis of survey data hard.  
+Respondents often share common characteristics, like being members of the same 
+household, which result in unobservable features that make parts of the observed data 
+dependent on each other. Small area problems have a further limitation: the directly 
+observed data contains only a limited amount of information that is usually inadequate to 
+make sensible inferences or predictions. Consequently, the modeling for small area data 
+has to borrow strength from indirect information. 
+
+
+<br>
+<br>
+
+<a id = "DS"> Let's see if we can come here </a>
+
+In our work on these topics, we use
+<font color = "cc0066">
+<i> <b> resampling
+techniques and Bayesian methods. 
+</b> </i>  </font>
+for consistent 
+estimation and inference, and prediction with high levels of  accuracy. We are developing 
+a framework that accommodates both classical (design-based)  survey properties
+and modern, model-based, inferential techniques. We are broadening the scope of 
+scope of applicability of these methods to new domains in climate science, food security, 
+neuroscience, transportation and networks, while also working on the traditional 
+application domain of survey sampling data. 
+ -->
+
+
+
+<!-- 
+ <li> 
+ [S. Majumdar and <b> S. Chatterjee </b>] <a href = 		"./Papers/DepthModelSelection_Main_06_06_17_1.pdf">
+General model discovery using statistical evaluation maps,
+</a>
+<i> submitted for publication. </i>
+</li> 
+ -->
+
+
+
+<!-- </ol> -->
+
+   </div><!--     This ends the content -->
+
+
+<!-- 
+      <p> <h3>
+      		&nbsp; &nbsp; Snigdhansu (Ansu) Chatterjee, <br>
+      		&nbsp; &nbsp; Department of Mathematics and Statistics, <br>
+      		&nbsp; &nbsp; University of Maryland Baltimore County, <br>
+      		&nbsp; &nbsp; Email: snigchat at umbc dot edu (preferred), <br>
+      		&nbsp; &nbsp; Phone: 410 dot 455 dot 2235. <br>
+		</h3>	
+		<br>
+		 <h4>&nbsp; &nbsp; &nbsp; &nbsp;  If you are interested in the <u> <b> Statistics </b> Ph.D. or MS programs</u> at UMBC, and do not find adequate or relevant information in the department or UMBC webpages (sometimes these websites are not up to date), feel free to contact me by email.
+		</h4> 
+		<br>
+       	</p>
+ -->
+  </div>
+
+<!-- END MAIN -->
+</div>
+
+<script>
+// Get the Sidebar
+var mySidebar = document.getElementById("mySidebar");
+
+// Get the DIV with overlay effect
+var overlayBg = document.getElementById("myOverlay");
+
+// Toggle between showing and hiding the sidebar, and add overlay effect
+function w3_open() {
+  if (mySidebar.style.display === 'block') {
+    mySidebar.style.display = 'none';
+    overlayBg.style.display = "none";
+  } else {
+    mySidebar.style.display = 'block';
+    overlayBg.style.display = "block";
+  }
+}
+
+// Close the sidebar with the close button
+function w3_close() {
+  mySidebar.style.display = "none";
+  overlayBg.style.display = "none";
+}
+</script>
+
+</body>
+</html>
