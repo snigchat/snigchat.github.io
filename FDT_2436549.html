@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>FDT Project (Chatterjee)</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="./StyleFiles/Style_2511291248.css">
+<link rel="stylesheet" href="./StyleFiles/Style_2511291248_Addendum.css">
+<!-- <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-theme-black.css"> -->
+<!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto"> -->
+<!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> -->
+<style>
+html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif;}
+.w3-sidebar {
+  z-index: 3;
+  width: 250px;
+  top: 43px;
+  bottom: 0;
+  height: inherit;
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="w3-top">
+  <div class="w3-bar w3-theme w3-top w3-left-align w3-large">
+    <a class="w3-bar-item w3-button w3-right w3-hide-large w3-hover-white w3-large w3-theme-l1" href="javascript:void(0)" onclick="w3_open()"><i class="fa fa-bars"></i></a>
+    <a id="top"></a>
+    <a href="#" class="w3-bar-item w3-button w3-theme-l1">Home</a>
+    <a href="#Contact" class="w3-bar-item w3-button w3-hide-small w3-hide-medium w3-hover-white">Contact</a>
+    <a href="#Team" class="w3-bar-item w3-button w3-hide-small w3-hover-white"> Team members</a>
+    <a href="#Papers" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Publications</a>
+    <a href="#News" class="w3-bar-item w3-button w3-hide-small w3-hover-white">News and events</a>
+<!--     <a href="#" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Research interests</a> -->
+<!-- 
+    <div class="nav__dropdown">
+            <a href="#Research" class="nav__link">
+            <i class='bx bx-user nav__icon' ></i>
+            <span class="w3-bar-item w3-button w3-hide-small w3-hover-white">Research interests</span>
+            <i class='bx bx-chevron-down nav__icon nav__dropdown-icon'></i>
+            </a>
+            <div class="nav__dropdown-collapse">
+              <div class="nav__dropdown-content">
+                <a href="#DTPM" class="nav__dropdown-item w3-hover-white">Digital Twins and Precision Medicine</a>
+                <a href="#DASC" class="nav__dropdown-item w3-hover-white">Data Sciences Foundations/Theory (AI-ML-Statistics)</a>
+                <a href="#CSI" class="nav__dropdown-item w3-hover-white">Conditional inference (Bayesian, resampling, EL, ...)</a>
+                <a href="#LDD" class="nav__dropdown-item w3-hover-white">Limited Description Data</a>
+<!~~ 
+                <a href="#" class="nav__dropdown-item w3-hover-white">Precision medicine using AI-ML-DS-Stat</a>
+ ~~>
+<!~~ 
+                <a href="#" class="nav__dropdown-item w3-hover-white">Environmental Sciences using AI-ML-DS-Stat</a>
+ ~~>
+                <a href="#DSA" class="nav__dropdown-item w3-hover-white">Other Trans-disciplinary Applications</a>
+              </div>
+            </div>
+          </div>
+ -->
+  </div>
+</div>
+
+<!-- 
+<header class="header">
+  ...
+  <div class="header__toggle">
+    <i class='bx bx-menu' id="header-toggle"></i>
+  </div>
+  </div>
+</header>
+ -->
+
+
+<!-- Sidebar -->
+<nav class="w3-sidebar w3-bar-block w3-collapse w3-large w3-theme-l5 w3-animate-left" id="mySidebar">
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-right w3-xlarge w3-padding-large w3-hover-black w3-hide-large" title="Close Menu">
+    <i class="fa fa-remove"></i>
+  </a>
+            <br>
+          <br>
+<!-- <img src="./Photo/Ami.jpg" style="width:100%" alt="Avatar"> -->
+<!--            <br> -->
+<!--  <h4 class="w3-bar-item"><b>Home</b></h4> -->
+	
+  <a class="w3-bar-item w3-button w3-hover-black" href="#">Home</a>
+  <a class="w3-bar-item w3-button w3-hover-black" href="#Contact">Contact</a>
+  <a class="w3-bar-item w3-button w3-hover-black" href="#Team">Team members</a>
+  <a class="w3-bar-item w3-button w3-hover-black" href="#Papers">Publications</a>
+  <a class="w3-bar-item w3-button w3-hover-black" href="#News">News and events</a>
+<!--   <a class="w3-bar-item w3-button w3-hover-black" href="#Research">Research Interests</a> -->
+<!-- 
+    <div class="nav__dropdown">
+            <a href="#" class="nav__link">
+            <i class='bx bx-user nav__icon' ></i>
+            <span class="w3-bar-item w3-button w3-hide-small w3-hover-white">Research interests</span><h6>
+<!~~             <i class='bx bx-chevron-down nav__icon nav__dropdown-icon'></i> ~~>
+            </a>
+            <p class="smaller-two">
+            <div class="nav__dropdown-collapse-side">
+              <div class="nav__dropdown-content-side">
+                <a href="#DASC" class="nav__dropdown-item w3-hover-white">AI-ML-Stat Foundations</a>
+                <a href="#" class="nav__dropdown-item w3-hover-white">Conditional inference </a>
+                <a href="#LDD" class="nav__dropdown-item w3-hover-white">Constrained Data</a>
+                <a href="#" class="nav__dropdown-item w3-hover-white">Digital Twins</a>
+                <a href="#" class="nav__dropdown-item w3-hover-white">Precision medicine</a>
+                <a href="#" class="nav__dropdown-item w3-hover-white">Environmental DS</a>
+                <a href="#" class="nav__dropdown-item w3-hover-white">Other Applications</a>
+              </div>
+            </div> </p>
+ 		</h6>
+           </div>
+ -->
+</nav>
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay w3-hide-large" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+<!-- Main content: shift it to the right by 300 pixels when the sidebar is visible -->
+<div class="w3-main" style="margin-left:300px">
+
+
+
+  <div class="w3-row w3-padding-64" >
+  	<br><br>
+      <h1 class="w3-text-teal">Collaborative Research: FDT-BioTech: Aspects of Digital Twin Studies for Neuroimages
+</h1>
+  	<br><br>
+      <h2 class="w3-text-teal">Brief description of the project:</h2>
+      <p> 
+		 <h4>
+Neurodegenerative diseases (for example, Alzheimer's disease, Parkinson's disease, multiple sclerosis) impact millions of people in the United States and result in hundreds of thousands of deaths. These disorders can affect people of all ages, although they are more common in older adults. Digital twin models, leveraging the exponential growth of biomedical data and artificial intelligence and data science techniques, are opening exciting avenues to obtain new insights into these diseases and revolutionize their treatment and prevention. We will address multiple problems on this interface, and develop data science-driven theoretical foundations, methodological tools and algorithmic principles for several aspects of digital twin models towards better understanding of digital twins as a whole, and in particular in the context of their use in neuroscience and in prevention, treatment and better understanding of neurodegenerative diseases. <!-- We will also address the ethical, legal, and social implications of using digital twin models in the context of healthcare in general, and in studying neurodegenerative diseases using magnetic resonance-technology driven images (MRI) in particular. This research will greatly aid in the deployment of digital twins in medical and healthcare practice, and will significantly advance neuroscience and the study of neurodegenerative diseases. -->
+<br>
+<br>
+We will address open problems in low-dimensional manifold learning, causal pathway searches and feature discoveries and selections, and develop multiple techniques for verification, validation and uncertainty quantification of digital twins using Bayesian techniques, data assimilation, resampling, empirical likelihood methods and topological data analysis. We will also develop dynamical system models, incorporating observational image data, for computational efficiency and synthetic data generation for ethical use of artificial intelligence and digital twin technology in studying neurodegenerative diseases. Additionally, we will develop knowledge graph driven systems for use by regulatory and other healthcare monitoring agencies for de-risking and easy implementation of data-driven modern technologies. 
+<!-- 
+We will work in conjunction with regulatory and other healthcare governing agencies towards better understanding of neurodegenerative diseases and successful deployment of data-driven technologies to mitigate suffering from such diseases. 
+ -->
+<!-- We will mentor, train and teach students on various aspects of digital twins, data science and neuroscience and their interconnections, and will help build a highly skilled workforce on these topics. -->
+<br> <br>
+This project is a collaborative effort between UMBC, UMN and Texas Tech.
+		</h4> 
+		<br>
+       	</p>
+  </div>
+
+  <div class="w3-row w3-padding-64"  id = "Contact">
+  	<br><br>
+      <h1 class="w3-text-teal">Contact:</h1>
+      <p> <h3>
+      		&nbsp; &nbsp; Snigdhansu (Ansu) Chatterjee, <br>
+      		&nbsp; &nbsp; Department of Mathematics and Statistics, <br>
+      		&nbsp; &nbsp; University of Maryland Baltimore County, <br>
+      		&nbsp; &nbsp; Email: snigchat at umbc dot edu (preferred), <br>
+      		&nbsp; &nbsp; Phone: 410 dot 455 dot 2235. <br>
+		</h3>	
+<!-- 
+		<br>
+		 <h4>&nbsp; &nbsp; &nbsp; &nbsp;  If you are interested in the <u> <b> Statistics </b> Ph.D. or MS programs</u> at UMBC, and do not find adequate or relevant information in the department or UMBC webpages (sometimes these websites are not up to date), feel free to contact me by email.
+		</h4> 
+		<br>
+ -->
+       	</p>
+  </div>
+
+
+  <div class="w3-row w3-padding-64" id = "Team">
+  	<br><br>
+      <h1 class="w3-text-teal" >FDT project members from UMBC:</h1>
+      <p> 
+		 <h4> Additional details will come soon.
+		 </h4> 
+		 <br>
+	<ol>
+	<li> <b> Siddhartha Nandy	</b> Post-doc. </li>
+	<li> <b> Vishal Subedi	</b> Grad student. </li>
+	<li> <b> Fred Azizi	</b> Grad student. </li>
+	<li> <b> Pratyusha Sarkar	</b> Grad student. </li>
+	<li> <b> Jhilam Sur	</b> Grad student. </li>
+	<li> <b> Yuting Liu	</b> Grad student. </li>
+	<li> <b> Olivia Yuengling	</b> Undergrad student. </li>
+<!-- 	<li> <b> Vishal Subedi	</b> Grad student. </li> -->
+       	</p>
+ 
+ 
+
+  </div>
+
+
+
+  <div class="w3-row w3-padding-64" id = "Papers">
+  	<br><br>
+      <h1 class="w3-text-teal">Publications:</h1>
+      <p> 
+		 <h4> Coming soon!
+<!-- 		 &nbsp; &nbsp; &nbsp; &nbsp;  For a listing of my papers, see my  -->
+<!--   <a href="https://scholar.google.com/citations?user=DPn4MMIAAAAJ", style = "text-decoration:none;;font-family:tahoma;color:green", ="" target="_blank"> Google Scholar profile. </a> -->
+
+		</h4> 
+		<br>
+       	</p>
+  </div>
+
+
+  <div class="w3-row w3-padding-64" id = "News">
+  	<br><br>
+      <h1 class="w3-text-teal">News and events:</h1>
+      <p> 
+<!-- 		 <h4>		</h4>  -->
+	<ol>
+		<li> 
+		<b> Award details for UMBC: </b> <a href = "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2436549", target="_blank", style = "text-decoration:none;;font-family:tahoma;color:green"> US NSF grant DMS-2436549. </a>
+		</li>
+
+		<li> 
+		<b> Award details for UMN: </b> <a href = " https://www.nsf.gov/awardsearch/show-award?AWD_ID=2436550", target="_blank", style = "text-decoration:none;;font-family:tahoma;color:green"> US NSF grant DMS-2436550. </a>
+		</li>
+
+		<li> 
+		<b> Award details for Texas Tech: </b> <a href = " https://www.nsf.gov/awardsearch/show-award?AWD_ID=2453756", target="_blank", style = "text-decoration:none;;font-family:tahoma;color:green"> US NSF grant DMS-2453756. </a>
+		</li>
+
+		
+		<li> 
+		<b> In the news: </b> <a href = "https://www.wmar2news.com/local/umbc-to-study-use-of-ai-for-neurodegenerative-diseases", target="_blank", style = "text-decoration:none;;font-family:tahoma;color:green"> UMBC to study use of AI for neurodegenerative diseases. </a>
+		</li>
+
+	<li> 
+		<b> In the news: </b> <a href = "https://umbc.edu/stories/digital-twinning-nsf-study/", target="_blank", style = "text-decoration:none;;font-family:tahoma;color:green"> UMBC researchers to study digital twinning technology, AI use in neurodegenerative diseases with NSF grant. </a>
+		</li>
+
+
+<!-- 
+		<li> 
+		<b> In the news: </b> <a href = "https://www.wmar2news.com/local/umbc-to-study-use-of-ai-for-neurodegenerative-diseases", target="_blank", style = "text-decoration:none;;font-family:tahoma;color:green"> UMBC to study use of AI for neurodegenerative diseases. </a>
+		</li>
+ -->
+		
+		
+	</ol>	
+		<br>
+       	</p>
+  </div>
+
+  
+  
+
+   </div><!--     This ends the content -->
+
+  </div>
+
+<!-- END MAIN -->
+</div>
+
+<script>
+// Get the Sidebar
+var mySidebar = document.getElementById("mySidebar");
+
+// Get the DIV with overlay effect
+var overlayBg = document.getElementById("myOverlay");
+
+// Toggle between showing and hiding the sidebar, and add overlay effect
+function w3_open() {
+  if (mySidebar.style.display === 'block') {
+    mySidebar.style.display = 'none';
+    overlayBg.style.display = "none";
+  } else {
+    mySidebar.style.display = 'block';
+    overlayBg.style.display = "block";
+  }
+}
+
+// Close the sidebar with the close button
+function w3_close() {
+  mySidebar.style.display = "none";
+  overlayBg.style.display = "none";
+}
+</script>
+
+</body>
+</html>
